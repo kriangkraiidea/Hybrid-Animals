@@ -21,7 +21,7 @@
     "lucide-react": "^0.513.0",
     "mongodb": "^5.9.2",
     "mongoose": "^7.6.3",
-    "next": "^15.1.4",
+    "next": "15.1.11",
     "next-auth": "^4.24.11",
     "next-firebase-auth-edge": "^1.8.2",
     "react": "^19.0.0",
